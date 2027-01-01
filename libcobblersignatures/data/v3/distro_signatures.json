@@ -4339,7 +4339,7 @@
           "boot"
         ],
         "version_file": "freebsd-version",
-        "version_file_regex": "USERLAND_VERSION=\"12.1-RELEASE.*\"",
+        "version_file_regex": "USERLAND_VERSION=\\\"12.1-RELEASE\\\"",
         "kernel_arch": "device\\.hints",
         "kernel_arch_regex": null,
         "supported_arches": [
@@ -4348,12 +4348,11 @@
           "ppc64",
           "ppc64le",
           "ppc64el",
-          "aarch64",
-          "arm"
+          "aarch64"
         ],
         "supported_repo_breeds": [],
-        "kernel_file": "base.txz",
-        "initrd_file": "base.txz",
+        "kernel_file": "base\\.txz",
+        "initrd_file": "base\\.txz",
         "isolinux_ok": false,
         "default_autoinstall": "",
         "kernel_options": "",
@@ -4428,7 +4427,7 @@
           "boot"
         ],
         "version_file": "freebsd-version",
-        "version_file_regex": "USERLAND_VERSION=\"12.2-RELEASE\"",
+        "version_file_regex": "USERLAND_VERSION=\\\"12.2-RELEASE\\\"",
         "kernel_arch": "device\\.hints",
         "kernel_arch_regex": null,
         "supported_arches": [
@@ -4437,12 +4436,11 @@
           "ppc64",
           "ppc64le",
           "ppc64el",
-          "aarch64",
-          "arm"
+          "aarch64"
         ],
         "supported_repo_breeds": [],
-        "kernel_file": "base.txz",
-        "initrd_file": "base.txz",
+        "kernel_file": "base\\.txz",
+        "initrd_file": "base\\.txz",
         "isolinux_ok": false,
         "default_autoinstall": "",
         "kernel_options": "",
@@ -4454,7 +4452,7 @@
           "boot"
         ],
         "version_file": "freebsd-version",
-        "version_file_regex": "USERLAND_VERSION=\"12.3-RELEASE\"",
+        "version_file_regex": "USERLAND_VERSION=\\\"12.3-RELEASE\\\"",
         "kernel_arch": "device\\.hints",
         "kernel_arch_regex": null,
         "supported_arches": [
@@ -4463,12 +4461,11 @@
           "ppc64",
           "ppc64le",
           "ppc64el",
-          "aarch64",
-          "arm"
+          "aarch64"
         ],
         "supported_repo_breeds": [],
-        "kernel_file": "base.txz",
-        "initrd_file": "base.txz",
+        "kernel_file": "base\\.txz",
+        "initrd_file": "base\\.txz",
         "isolinux_ok": false,
         "default_autoinstall": "",
         "kernel_options": "",
@@ -4506,7 +4503,7 @@
           "boot"
         ],
         "version_file": "freebsd-version",
-        "version_file_regex": "USERLAND_VERSION=\"13.0-RELEASE\"",
+        "version_file_regex": "USERLAND_VERSION=\\\"13.0-RELEASE\\\"",
         "kernel_arch": "device\\.hints",
         "kernel_arch_regex": null,
         "supported_arches": [
@@ -4518,8 +4515,8 @@
           "aarch64"
         ],
         "supported_repo_breeds": [],
-        "kernel_file": "base.txz",
-        "initrd_file": "base.txz",
+        "kernel_file": "base\\.txz",
+        "initrd_file": "base\\.txz",
         "isolinux_ok": false,
         "default_autoinstall": "",
         "kernel_options": "",
@@ -4656,7 +4653,7 @@
           "boot"
         ],
         "version_file": "freebsd-version",
-        "version_file_regex": "USERLAND_VERSION=\"14.0-RELEASE\"",
+        "version_file_regex": "USERLAND_VERSION=\\\"14.0-RELEASE\\\"",
         "kernel_arch": "device\\.hints",
         "kernel_arch_regex": null,
         "supported_arches": [
@@ -4668,8 +4665,8 @@
           "aarch64"
         ],
         "supported_repo_breeds": [],
-        "kernel_file": "base.txz",
-        "initrd_file": "base.txz",
+        "kernel_file": "base\\.txz",
+        "initrd_file": "base\\.txz",
         "isolinux_ok": false,
         "default_autoinstall": "",
         "kernel_options": "",
@@ -5279,8 +5276,7 @@
         ]
       }
     },
-    "unix": {
-    },
+    "unix": {},
     "windows": {
       "2003": {
         "signatures": [
@@ -5719,6 +5715,678 @@
         "supported_repo_breeds": [],
         "kernel_file": "",
         "initrd_file": "",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      }
+    },
+    "openbsd": {
+      "openbsd6.8": {
+        "signatures": [
+          "bsd\\.rd"
+        ],
+        "version_file": null,
+        "version_file_regex": null,
+        "kernel_arch": "",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "i386",
+          "amd64",
+          "aarch64",
+          "ppc64"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "pxeboot",
+        "initrd_file": "bsd\\.rd",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      },
+      "openbsd6.9": {
+        "signatures": [
+          "bsd\\.rd"
+        ],
+        "version_file": null,
+        "version_file_regex": null,
+        "kernel_arch": "",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "i386",
+          "amd64",
+          "aarch64",
+          "ppc64"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "pxeboot",
+        "initrd_file": "bsd\\.rd",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      },
+      "openbsd7.0": {
+        "signatures": [
+          "bsd\\.rd"
+        ],
+        "version_file": null,
+        "version_file_regex": null,
+        "kernel_arch": "",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "i386",
+          "amd64",
+          "aarch64",
+          "ppc64"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "pxeboot",
+        "initrd_file": "bsd\\.rd",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      },
+      "openbsd7.1": {
+        "signatures": [
+          "bsd\\.rd"
+        ],
+        "version_file": null,
+        "version_file_regex": null,
+        "kernel_arch": "",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "i386",
+          "amd64",
+          "aarch64",
+          "ppc64"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "pxeboot",
+        "initrd_file": "bsd\\.rd",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      },
+      "openbsd7.2": {
+        "signatures": [
+          "bsd\\.rd"
+        ],
+        "version_file": null,
+        "version_file_regex": null,
+        "kernel_arch": "",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "i386",
+          "amd64",
+          "aarch64",
+          "ppc64"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "pxeboot",
+        "initrd_file": "bsd\\.rd",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      },
+      "openbsd7.3": {
+        "signatures": [
+          "bsd\\.rd"
+        ],
+        "version_file": null,
+        "version_file_regex": null,
+        "kernel_arch": "",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "i386",
+          "amd64",
+          "aarch64",
+          "ppc64"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "pxeboot",
+        "initrd_file": "bsd\\.rd",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      },
+      "openbsd7.4": {
+        "signatures": [
+          "bsd\\.rd"
+        ],
+        "version_file": null,
+        "version_file_regex": null,
+        "kernel_arch": "",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "i386",
+          "amd64",
+          "aarch64",
+          "ppc64"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "pxeboot",
+        "initrd_file": "bsd\\.rd",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      },
+      "openbsd7.5": {
+        "signatures": [
+          "bsd\\.rd"
+        ],
+        "version_file": null,
+        "version_file_regex": null,
+        "kernel_arch": "",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "i386",
+          "amd64",
+          "aarch64",
+          "ppc64"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "pxeboot",
+        "initrd_file": "bsd\\.rd",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      },
+      "openbsd7.6": {
+        "signatures": [
+          "bsd\\.rd"
+        ],
+        "version_file": null,
+        "version_file_regex": null,
+        "kernel_arch": "",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "i386",
+          "amd64",
+          "aarch64",
+          "ppc64"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "pxeboot",
+        "initrd_file": "bsd\\.rd",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      },
+      "openbsd7.7": {
+        "signatures": [
+          "bsd\\.rd"
+        ],
+        "version_file": null,
+        "version_file_regex": null,
+        "kernel_arch": "",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "i386",
+          "amd64",
+          "aarch64",
+          "ppc64"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "pxeboot",
+        "initrd_file": "bsd\\.rd",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      }
+    },
+    "netbsd": {
+      "netbsd7.0": {
+        "signatures": [
+          "netbsd\\.iso"
+        ],
+        "version_file": null,
+        "version_file_regex": null,
+        "kernel_arch": "",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "i386",
+          "amd64",
+          "aarch64",
+          "ppc64",
+          "arm"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "pxeboot_ia32\\.bin",
+        "initrd_file": "INSTALL\\.fs",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      },
+      "netbsd7.1": {
+        "signatures": [
+          "netbsd\\.iso"
+        ],
+        "version_file": null,
+        "version_file_regex": null,
+        "kernel_arch": "",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "i386",
+          "amd64",
+          "aarch64",
+          "ppc64",
+          "arm"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "pxeboot_ia32\\.bin",
+        "initrd_file": "INSTALL\\.fs",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      },
+      "netbsd7.2": {
+        "signatures": [
+          "netbsd\\.iso"
+        ],
+        "version_file": null,
+        "version_file_regex": null,
+        "kernel_arch": "",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "i386",
+          "amd64",
+          "aarch64",
+          "ppc64",
+          "arm"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "pxeboot_ia32\\.bin",
+        "initrd_file": "INSTALL\\.fs",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      },
+      "netbsd8.0": {
+        "signatures": [
+          "netbsd\\.iso"
+        ],
+        "version_file": null,
+        "version_file_regex": null,
+        "kernel_arch": "",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "i386",
+          "amd64",
+          "aarch64",
+          "ppc64",
+          "arm"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "pxeboot_ia32\\.bin",
+        "initrd_file": "INSTALL\\.fs",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      },
+      "netbsd8.1": {
+        "signatures": [
+          "netbsd\\.iso"
+        ],
+        "version_file": null,
+        "version_file_regex": null,
+        "kernel_arch": "",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "i386",
+          "amd64",
+          "aarch64",
+          "ppc64",
+          "arm"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "pxeboot_ia32\\.bin",
+        "initrd_file": "INSTALL\\.fs",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      },
+      "netbsd8.2": {
+        "signatures": [
+          "netbsd\\.iso"
+        ],
+        "version_file": null,
+        "version_file_regex": null,
+        "kernel_arch": "",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "i386",
+          "amd64",
+          "aarch64",
+          "ppc64",
+          "arm"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "pxeboot_ia32\\.bin",
+        "initrd_file": "INSTALL\\.fs",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      },
+      "netbsd8.3": {
+        "signatures": [
+          "netbsd\\.iso"
+        ],
+        "version_file": null,
+        "version_file_regex": null,
+        "kernel_arch": "",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "i386",
+          "amd64",
+          "aarch64",
+          "ppc64",
+          "arm"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "pxeboot_ia32\\.bin",
+        "initrd_file": "INSTALL\\.fs",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      },
+      "netbsd9.0": {
+        "signatures": [
+          "netbsd\\.iso"
+        ],
+        "version_file": null,
+        "version_file_regex": null,
+        "kernel_arch": "",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "i386",
+          "amd64",
+          "aarch64",
+          "ppc64",
+          "arm"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "pxeboot_ia32\\.bin",
+        "initrd_file": "INSTALL\\.fs",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      },
+      "netbsd9.1": {
+        "signatures": [
+          "netbsd\\.iso"
+        ],
+        "version_file": null,
+        "version_file_regex": null,
+        "kernel_arch": "",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "i386",
+          "amd64",
+          "aarch64",
+          "ppc64",
+          "arm"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "pxeboot_ia32\\.bin",
+        "initrd_file": "INSTALL\\.fs",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      },
+      "netbsd9.2": {
+        "signatures": [
+          "netbsd\\.iso"
+        ],
+        "version_file": null,
+        "version_file_regex": null,
+        "kernel_arch": "",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "i386",
+          "amd64",
+          "aarch64",
+          "ppc64",
+          "arm"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "pxeboot_ia32\\.bin",
+        "initrd_file": "INSTALL\\.fs",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      },
+      "netbsd9.3": {
+        "signatures": [
+          "netbsd\\.iso"
+        ],
+        "version_file": null,
+        "version_file_regex": null,
+        "kernel_arch": "",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "i386",
+          "amd64",
+          "aarch64",
+          "ppc64",
+          "arm"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "pxeboot_ia32\\.bin",
+        "initrd_file": "INSTALL\\.fs",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      },
+      "netbsd9.4": {
+        "signatures": [
+          "netbsd\\.iso"
+        ],
+        "version_file": null,
+        "version_file_regex": null,
+        "kernel_arch": "",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "i386",
+          "amd64",
+          "aarch64",
+          "ppc64",
+          "arm"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "pxeboot_ia32\\.bin",
+        "initrd_file": "INSTALL\\.fs",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      },
+      "netbsd10.0": {
+        "signatures": [
+          "netbsd\\.iso"
+        ],
+        "version_file": null,
+        "version_file_regex": null,
+        "kernel_arch": "",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "i386",
+          "amd64",
+          "aarch64",
+          "ppc64",
+          "arm"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "pxeboot_ia32\\.bin",
+        "initrd_file": "INSTALL\\.fs",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      },
+      "netbsd10.1": {
+        "signatures": [
+          "netbsd\\.iso"
+        ],
+        "version_file": null,
+        "version_file_regex": null,
+        "kernel_arch": "",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "i386",
+          "amd64",
+          "aarch64",
+          "ppc64",
+          "arm"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "pxeboot_ia32\\.bin",
+        "initrd_file": "INSTALL\\.fs",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      }
+    },
+    "ghostbsd": {
+      "ghostbsd21.05-R12.0": {
+        "signatures": [
+          "boot"
+        ],
+        "version_file": "iso\\.version",
+        "version_file_regex": "GhostBSD 21.05-R12.0",
+        "kernel_arch": "device\\.hints",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "amd64"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "base\\.txz",
+        "initrd_file": "base\\.txz",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      },
+      "ghostbsd24.01-R14.0": {
+        "signatures": [
+          "boot"
+        ],
+        "version_file": "iso\\.version",
+        "version_file_regex": "GhostBSD 24.01-R14.0",
+        "kernel_arch": "device\\.hints",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "amd64"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "base\\.txz",
+        "initrd_file": "base\\.txz",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      },
+      "ghostbsd24.10-R14.1": {
+        "signatures": [
+          "boot"
+        ],
+        "version_file": "iso\\.version",
+        "version_file_regex": "GhostBSD 24.10-R14.1",
+        "kernel_arch": "device\\.hints",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "amd64"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "base\\.txz",
+        "initrd_file": "base\\.txz",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      },
+      "ghostbsd25.01-R14.2": {
+        "signatures": [
+          "boot"
+        ],
+        "version_file": "iso\\.version",
+        "version_file_regex": "GhostBSD 25.01-R14.2",
+        "kernel_arch": "device\\.hints",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "amd64"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "base\\.txz",
+        "initrd_file": "base\\.txz",
+        "isolinux_ok": false,
+        "default_autoinstall": "",
+        "kernel_options": "",
+        "kernel_options_post": "",
+        "boot_files": []
+      },
+      "ghostbsd25.02-R14.3": {
+        "signatures": [
+          "boot"
+        ],
+        "version_file": "iso\\.version",
+        "version_file_regex": "GhostBSD 25.02-R14.3",
+        "kernel_arch": "device\\.hints",
+        "kernel_arch_regex": null,
+        "supported_arches": [
+          "amd64"
+        ],
+        "supported_repo_breeds": [],
+        "kernel_file": "base\\.txz",
+        "initrd_file": "base\\.txz",
         "isolinux_ok": false,
         "default_autoinstall": "",
         "kernel_options": "",

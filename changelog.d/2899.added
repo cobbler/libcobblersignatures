@@ -1,0 +1,1 @@
+Added `openbsd` (6.8–7.7), `netbsd` (7.0–10.1) and `ghostbsd` (21.05–25.02) breeds and the missing `freebsd` 12.1–14.0 versions to the v2 and v3 signatures and schemas (cobbler/cobbler#2899).

@@ -8,7 +8,7 @@
       "description": "The set of supported operating system breeds (e.g. redhat, debian, suse), each mapping to its supported versions.",
       "type": "object",
       "patternProperties": {
-        "redhat|debian|ubuntu|suse|vmware|freebsd|xen|unix|windows|powerkvm|generic": {
+        "redhat|debian|ubuntu|suse|vmware|freebsd|xen|unix|windows|powerkvm|generic|openbsd|netbsd|ghostbsd": {
           "anyOf": [
             {
               "type": "object",
